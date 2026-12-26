@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Myra AI",
+    "slug": "myra-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.myraai.social",
+      "versionCode": 1
+    }
+  }
+}
